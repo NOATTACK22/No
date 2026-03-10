@@ -1,0 +1,21 @@
+{
+    "sistem_aktif": true,
+    "kullanicilar": {
+        "yokedicidinazor12": {
+            "isim": "YOKEDİCİ DINAZOR",
+            "yetki": "ADMIN",
+            "ip": "Gizli",
+            "eposta": "supreme@terminal.com",
+            "kayit_tarihi": "2024-05-22"
+        }
+    },
+    "global_chat": [
+        {
+            "user": "SİSTEM",
+            "msg": "Supreme Terminal V16 Aktif. Tek Yetkili: yokedicidinazor12",
+            "time": "12:00"
+        }
+    ],
+    "ozel_mesajlar": [],
+    "yasakli_kelimeler": []
+}
